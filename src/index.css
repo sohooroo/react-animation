@@ -3,11 +3,12 @@
 
 body {
   font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
-  background: #111;
+  background: #adadad;
   color: #fff;
 }
 
 section {
+  height: 100vh;
   height: 100svh;
   display: flex;
   align-items: center;
